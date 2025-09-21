@@ -1,0 +1,12 @@
+.country{
+    background-color: green;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+.visited-country{
+    background-color: blueviolet;
+}

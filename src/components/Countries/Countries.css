@@ -1,0 +1,16 @@
+.countries{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:10px;
+}
+
+.visited-img-list{
+    display: flex;
+    gap:10px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+.visited-flag{
+    max-width: 70px;
+}
